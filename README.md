@@ -56,7 +56,7 @@ My *strategy*: 1) "Check your seat", resources 2) Take a small or big step, reco
 
 🔭 I’m currently looking for a job.
 
-My main projects:
+GitHub owned by Microsoft under USA goverment.
 
 <!--
 - 🔭 I’m currently working on ... search for work
