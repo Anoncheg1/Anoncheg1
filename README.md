@@ -1,9 +1,9 @@
 ## Hi, I'm a programmer, AI and Data Scientist 👋
 My main languages are **Python** and **Bash Shell**.
 
-My favorite *text editor* is [GNU Emacs](https://www.gnu.org/software/emacs/)
+My *text editor* is [GNU Emacs](https://www.gnu.org/software/emacs/)
 
-My favorite *OS* is [Gentoo GNU/Linux](https://www.gentoo.org/)
+My *OS* is [Gentoo GNU/Linux](https://www.gentoo.org/)
 
 My *philosophy* is free and open-source software and anonymity (the Internet ethic).
 
