@@ -9,7 +9,7 @@ My *philosophy* is free and open-source software and anonymity (the Internet eth
 
 My *strategy*: 1) "Check your seat", resources 2) Take a small or big step, record or ignore completely.
 
-### Here is my notes and my knowledge:
+### Notes:
 |  |  |
 | --- | --- |
 | [<img src="https://www.python.org/static/favicon.ico" width="30" height="30"> Python](https://anoncheg1.github.io/yet_another_insignificant_programming_notes/python.html)   |  [<img src="https://julialang.org/assets/infra/julia.ico" width="30" height="30"> Julia programming language](https://anoncheg1.github.io/yet_another_insignificant_programming_notes/julia.html)  |
