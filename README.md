@@ -56,7 +56,7 @@ My *strategy*: 1) "Check your seat", resources 2) Take a small or big step, reco
 
 🔭 I’m currently looking for a job.
 
-GitHub owned by Microsoft under USA goverment.
+GitHub is owned by Microsoft, a U.S.-pwned company. 
 
 <!--
 - 🔭 I’m currently working on ... search for work
