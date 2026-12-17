@@ -1,4 +1,4 @@
-## Hi, I'm a programmer, AI and Data Scientist 👋
+## Hi, I'm a programmer, AI Engineer and Data Scientist 👋
 My main languages are **Python** and **Bash Shell**.
 
 My *text editor* is [GNU Emacs](https://www.gnu.org/software/emacs/)
